@@ -1,0 +1,15 @@
+name: AxEvent
+main: com.axevent.AxEventPlugin
+version: 1.0.0
+api-version: '1.21'
+description: Auto server events with bossbar and notifications
+authors:
+  - PridXD
+commands:
+  axevent:
+    description: AxEvent admin
+    usage: /axevent <setperiod|setprenotify|setreveal> <seconds>
+    permission: axevent.admin
+permissions:
+  axevent.admin:
+    default: op
